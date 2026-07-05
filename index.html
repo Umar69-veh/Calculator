@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./styles.css" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2056'%3E%3Crect%20width='56'%20height='56'%20rx='14'%20fill='%2310%2013%201f'/%3E%3Crect%20x='9'%20y='12'%20width='38'%20height='32'%20rx='10'%20fill='none'%20stroke='%232bd3c6'%20stroke-width='3'/%3E%3Ctext%20x='28'%20y='34'%20text-anchor='middle'%20font-family='Arial'%20font-size='18'%20font-weight='800'%20fill='%23ffb545'%3E%3C/text%3E%3Cpath%20d='M20%2024h16M28%201?%20'%20/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3Crect%20width='180'%20height='180'%20rx='48'%20fill='%23110%2014%201f'/%3E%3Crect%20x='34'%20y='38'%20width='112'%20height='104'%20rx='32'%20fill='none'%20stroke='%232bd3c6'%20stroke-width='12'/%3E%3Ctext%20x='90'%20y='112'%20text-anchor='middle'%20font-family='Arial'%20font-size='60'%20font-weight='800'%20fill='%23ffb545'%3E%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <main class="shell" aria-label="Calculator app">
+      <section class="calculator" aria-label="Calculator">
+        <div class="topbar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>Calc</span>
+          </div>
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <div class="display" aria-live="polite">
+          <div class="history" id="history">&nbsp;</div>
+          <output class="result" id="result">0</output>
+        </div>
+
+        <div class="keypad" aria-label="Calculator keys">
+          <button class="key utility" type="button" data-action="clear">AC</button>
+          <button class="key utility" type="button" data-action="sign">+/-</button>
+          <button class="key utility" type="button" data-action="percent">%</button>
+          <button class="key operator" type="button" data-operator="/">/</button>
+
+          <button class="key" type="button" data-number="7">7</button>
+          <button class="key" type="button" data-number="8">8</button>
+          <button class="key" type="button" data-number="9">9</button>
+          <button class="key operator" type="button" data-operator="*">x</button>
+
+          <button class="key" type="button" data-number="4">4</button>
+          <button class="key" type="button" data-number="5">5</button>
+          <button class="key" type="button" data-number="6">6</button>
+          <button class="key operator" type="button" data-operator="-">-</button>
+
+          <button class="key" type="button" data-number="1">1</button>
+          <button class="key" type="button" data-number="2">2</button>
+          <button class="key" type="button" data-number="3">3</button>
+          <button class="key operator" type="button" data-operator="+">+</button>
+
+          <button class="key ghost" type="button" data-action="delete">DEL</button>
+          <button class="key" type="button" data-number="0">0</button>
+          <button class="key" type="button" data-action="decimal">.</button>
+          <button class="key equals" type="button" data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
